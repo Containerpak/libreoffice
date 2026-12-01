@@ -4,7 +4,7 @@
   "name": "LibreOffice",
   "description": "The free and open source office suite.",
   "version": "26.2.4.2",
-  "image": "ghcr.io/containerpak/libreoffice@sha256:461512b14118c49c8c62b592e55163fa8c18315c3ddab227a94cb0087d96770a",
+  "image": "ghcr.io/containerpak/libreoffice@sha256:2ac5fb1c62ca5e85d82150f19bc6f6fbc4d24d0d6e8e7fc218ff4e0517bacc4a",
   "binaries": [
     "/usr/bin/libreoffice"
   ],
